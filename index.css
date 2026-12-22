@@ -1,3 +1,18 @@
 body {
     font-size: 30px;
+    margin-top: 0px;
+    margin-left: 0px;
+}
+
+#navBar {
+    display: flex;
+    background-color: #464646;
+    padding-left: 10px;
+    justify-content: start;
+    gap: 10px;
+    font-size: 10px;
+    @media (min-width: 950px) {
+        font-size: 30px;
+        gap: 35px;
+    }
 }
